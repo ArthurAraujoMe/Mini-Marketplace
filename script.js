@@ -2,9 +2,9 @@
 const produtos = [
     {
         id: 1,
-        nome: "Positivo Motion C4500C",
-        preco: 1100.00,
-        imagem: "./imagens/images.jpg"
+        nome: "Grease Blizzard Knuckle",
+        preco: 520.00,
+        imagem: "./imagens/Grease Blizzard Knuckle.jpeg"
     },
     {
         id: 2,
@@ -14,26 +14,26 @@ const produtos = [
     },
     {
         id: 3,
-        nome: "Calça baggy",
-        preco: 150.00,
-        imagem: "./imagens/images (2).jpg"
+        nome: "Driver Sclash",
+        preco: 572.99,
+        imagem: "./imagens/driverSclash.avif"
     },
     {
         id: 4,
-        nome: "Boneco Articulado",
-        preco: 25.00,
-        imagem: "./imagens/images (3).jpg"
+        nome: "Transteam Gun",
+        preco: 580.00,
+        imagem: "./imagens/Transteam Gun.jpeg"
     },
     {
         id: 5,
-        nome: "Trembolona",
-        preco: 25.00,
-        imagem: "./imagens/images (4).jpg"
+        nome: "Nebulasteam Gun",
+        preco: 569.99,
+        imagem: "./imagens/Nebulasteam Gun.jpeg"
     },
     {
         id: 6,
         nome: "Evolt Driver",
-        preco: 250.00,
+        preco: 450.00,
         imagem: "./imagens/driverevol.webp"
     }
 ];
